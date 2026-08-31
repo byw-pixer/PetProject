@@ -1,0 +1,28 @@
+D:\Project\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.exe
+D:\Project\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.deps.json
+D:\Project\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.runtimeconfig.json
+D:\Project\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.dll
+D:\Project\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.pdb
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.AssemblyInfoInputs.cache
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.AssemblyInfo.cs
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.csproj.CoreCompileInputs.cache
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.dll
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\refint\PractWork18.dll
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.pdb
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.genruntimeconfig.cache
+D:\Project\PractWork18\PractWork18\obj\Debug\net10.0\ref\PractWork18.dll
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.exe
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.deps.json
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.runtimeconfig.json
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.dll
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.pdb
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.GeneratedMSBuildEditorConfig.editorconfig
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.AssemblyInfoInputs.cache
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.AssemblyInfo.cs
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.csproj.CoreCompileInputs.cache
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.dll
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\refint\PractWork18.dll
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.pdb
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\PractWork18.genruntimeconfig.cache
+E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\obj\Debug\net10.0\ref\PractWork18.dll

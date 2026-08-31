@@ -1,0 +1,81 @@
+D:\Project\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe.config
+D:\Project\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe
+D:\Project\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.pdb
+D:\Project\Сборник заданий v2\Сборник заданий v2\bin\Debug\FontAwesome.Sharp.dll
+D:\Project\Сборник заданий v2\Сборник заданий v2\bin\Debug\Guna.UI2.dll
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.AssemblyReference.cache
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.Form1.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.Properties.Resources.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.GenerateResource.cache
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.CoreCompileInputs.cache
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\_______ .3D6F3748.Up2Date
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.exe
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.pdb
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork9.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork10.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork11.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork12.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.fimCurvesDraw.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork13.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe.manifest
+D:\Project\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.application
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.exe.manifest
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.application
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork15.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork17.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork14.resources
+D:\Project\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork16.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe.config
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe.manifest
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.application
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.pdb
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\bin\Debug\FontAwesome.Sharp.dll
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\bin\Debug\Guna.UI2.dll
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.AssemblyReference.cache
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.fimCurvesDraw.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.Form1.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork10.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork11.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork12.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork13.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork14.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork15.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork16.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork17.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork9.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.Properties.Resources.resources
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.GenerateResource.cache
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.CoreCompileInputs.cache
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.exe.manifest
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.application
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\_______ .3D6F3748.Up2Date
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.exe
+E:\Практические работы по C#\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.pdb
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe.config
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe.manifest
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.application
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.exe
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\bin\Debug\Сборник заданий v2.pdb
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\bin\Debug\Guna.UI2.dll
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.AssemblyReference.cache
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.fimCurvesDraw.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.Form1.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork10.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork11.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork12.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork13.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork14.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork15.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork16.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork17.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.PractWork9.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник_заданий_v2.Properties.Resources.resources
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.GenerateResource.cache
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.csproj.CoreCompileInputs.cache
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.exe.manifest
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.application
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\_______ .3D6F3748.Up2Date
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.exe
+C:\Users\Windows\Desktop\Сборник заданий v2\Сборник заданий v2\obj\Debug\Сборник заданий v2.pdb
