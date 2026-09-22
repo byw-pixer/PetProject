@@ -123,6 +123,6 @@ namespace Сборник_заданий_v2
             openChicldForm(new PractWork17());
 
         private void PractWork18_Click(object sender, EventArgs e) =>
-            Process.Start("\"E:\\Практические работы по C#\\Сборник заданий v2\\PractWork18\\PractWork18\\bin\\Debug\\net10.0\\PractWork18.exe\"");
+            Process.Start(@"E:\Практические работы по C#\Сборник заданий v2\PractWork18\PractWork18\bin\Debug\net10.0\PractWork18.exe");
     }
 }
